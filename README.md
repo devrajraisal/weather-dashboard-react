@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="WeatherNow banner" width="100%"></p>
+
 # WeatherNow
 
 **Live demo:** https://devrajraisal.github.io/weather-dashboard-react/
@@ -5,6 +7,11 @@
 A weather dashboard built with React and Vite. Search any city, see current conditions, a 5-day forecast, an hourly breakdown, and a page theme that changes with the weather.
 
 The app works in two modes. With an OpenWeatherMap API key it shows live data. Without a key it runs in demo mode with sample data for a few cities, so anyone can clone it and see it working straight away.
+
+
+## Why I built this
+
+Most weather apps shout for attention. WeatherNow stays quiet: one glance and the full picture, and a demo mode so anyone can run it without an API key.
 
 ## Features
 
@@ -94,3 +101,7 @@ The first version of this project was a single HTML file. It is kept in the `leg
 ## License
 
 MIT. See the `LICENSE` file.
+
+---
+
+**More of my work:** [Orbixedge CRM](https://orbixedge.com/products/crm) · [ShopEase](https://github.com/devrajraisal/react-ecommerce-platform) · [JobTrail](https://github.com/devrajraisal/job-application-tracker) · [CampaignHQ](https://github.com/devrajraisal/campaignhq) · [TaskFlow](https://github.com/devrajraisal/kanban-task-manager) · [WeatherNow](https://github.com/devrajraisal/weather-dashboard-react)
